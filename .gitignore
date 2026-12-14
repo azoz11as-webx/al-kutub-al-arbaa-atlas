@@ -1,0 +1,10 @@
+node_modules/
+dist/
+web-build/
+.expo/
+expo-env.d.ts
+.env
+.env.*
+*.log
+.DS_Store
+*.tsbuildinfo
